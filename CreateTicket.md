@@ -1,6 +1,6 @@
 This is a simple Visualforce page that allows users to submit tickets. It contains fields for Subject, Description, TrackingID__c. These values are used to create a case. The Tracking ID is optional.
 
-# Component Bundle
+# Components
 
 * CreateTicket.page
 * CreateTicketControllerExt.cls
