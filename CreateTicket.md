@@ -7,4 +7,4 @@ This is a simple Visualforce page that allows users to submit tickets. It contai
 
 # CreateTicketControllerExt.cls Functions
 
-* saveTicket is a function that saves a record of the case type.
+* saveTicket() is a function that saves a record of the case type.
