@@ -1,0 +1,1 @@
+This visual force page allows a user to search accounts and returns a list of accounts that fit the search criteria and that are owned by the logged in user. It references the AccountLookupController Apex class, and calls the searchAccounts() and UpdateAccounts() methods for database operations. 
