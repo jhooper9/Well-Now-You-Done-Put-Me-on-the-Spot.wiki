@@ -4,6 +4,8 @@ This Repository contains the code and metadata for the May 11th Salesforce batch
 [ERD](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/ERD)
 
 [Retrospective](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Retrospective)
+
+[Daily Standups](https://docs.google.com/document/d/1RR9QBeGPErSCBEixGVyJ8xEsWh1HsUrmVq2PHD3m5YI/edit?usp=sharing)
 ***
 
 # Visualforce Pages and Controllers
