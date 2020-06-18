@@ -16,5 +16,7 @@ This Repository contains the code and metadata for the May 11th Salesforce batch
 
 # Community Pages
 * [Community: contactSupport](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Community:-contactSupport)
+* [Community: Customizaton](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Community:-Customization)
 * [Community: myAccount](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Community:-myAccount)
 * [Community: trackingPage](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Community:-trackingPage)
+* [Community: shippingPage](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Community:-shippingPage)
