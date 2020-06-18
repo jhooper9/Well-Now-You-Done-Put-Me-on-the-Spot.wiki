@@ -1,0 +1,1 @@
+![Project1ERD-Less Loops](https://user-images.githubusercontent.com/28581618/84964726-188d0980-b0ca-11ea-851a-ca43e8483085.png)
