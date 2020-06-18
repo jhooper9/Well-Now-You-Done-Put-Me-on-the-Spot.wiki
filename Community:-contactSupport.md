@@ -10,3 +10,4 @@ This component serves to hold the image of mailing envelopes and a hand holding 
 * ServicePageImage.png
 ## Views
 This component gives the community page its customization, i.e. background colors.
+* contactSupport
