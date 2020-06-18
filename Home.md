@@ -14,16 +14,6 @@ This Repository contains the code and metadata for the May 11th Salesforce batch
 
 ***
 
-# Objects
-* [Account__c](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Account__c)
-* [Delivery__c](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Delivery__c)
-* [Incident__c](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Incident__c)
-* [Inhabitant__c](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Inhabitant__c)
-* [Package__c](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Package__c)
-* [Route__c](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Route__c)
-
-***
-
 # Community Pages
 * [Community: contactSupport](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Community:-contactSupport)
 * [Community: myAccount](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Community:-myAccount)
