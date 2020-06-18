@@ -3,7 +3,7 @@
 ***
 
 # Custom Objects
-* [Account__c](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Account__c)
+* [Address__c](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Address__c)
 * [Delivery__c](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Delivery__c)
 * [Incident__c](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Incident__c)
 * [Inhabitant__c](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Inhabitant__c)
