@@ -2,7 +2,6 @@ Welcome to the Well-Now-You-Done-Put-Me-on-the-Spot wiki!
 This Repository contains the code and metadata for the May 11th Salesforce batch Project 1, for team Well Now You Done Put Me On The Spot. This Salesforce Community based app utilizes Visualforce pages to display information related packages in the shipping process. The objective of this app is to provide a better platform for customer support, as well as streamlining both the internal and external user experience.
 
 [ERD](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/ERD)
-
 [Retrospective](https://github.com/jhooper9/Well-Now-You-Done-Put-Me-on-the-Spot/wiki/Retrospective)
 ***
 
